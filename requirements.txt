@@ -1,0 +1,5 @@
+numpy>=1.24
+Pillow>=10.0
+opencv-python>=4.8
+# Blender data passes: either install Blender 4.2+ and set FIGHT_BLENDER to blender(.exe),
+# or use the bpy module (Python 3.13 wheel):  pip install bpy
